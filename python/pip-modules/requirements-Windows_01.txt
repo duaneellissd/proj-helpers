@@ -1,0 +1,11 @@
+#
+# The windows requirements are split into two parts.
+# REASON:
+#     Some packages cannot be installed unless
+#     the setup tools are already installed.
+#
+# For more details see the "run_pip.py" script (part of this package)
+# or review this issue on github:
+#
+# https://github.com/pypa/pip/issues/14436
+setuptools

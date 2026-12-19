@@ -1,0 +1,9 @@
+bash/test2.sh:14: hello world
+bash/test2.sh:16: INFO: This is some info
+bash/test2.sh:19: DBG: This will be printed
+bash/test2.sh:22: DBG: now it is printed
+bash/test2.sh:25: DBG: now it is high enough.
+bash/test2.sh:40: DBG: at start of one two
+bash/test2.sh:35: DBG: Inside-one
+bash/test2.sh:29: DBG: inside-two
+bash/test2.sh:42: DBG: at end of one two

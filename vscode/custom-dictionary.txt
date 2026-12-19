@@ -1,0 +1,6 @@
+#
+# These are comments.
+# For details see: https://cspell.org/docs/dictionaries/custom-dictionaries
+lostarm
+DBG
+CLI

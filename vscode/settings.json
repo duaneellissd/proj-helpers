@@ -1,0 +1,15 @@
+{
+    "python.testing.unittestEnabled": true,
+    "python.testing.pytestEnabled": false,
+    "python.testing.unittestArgs": [
+	"-v",
+	"-s",
+	"./tests",
+	"-p",
+	"test_*.py"
+    ],
+    "python.linting.pylintEnabled" : true,
+    "python.linting.enaled" : true,
+    "python.analysis.typeCheckingMode" : "strict"
+
+}

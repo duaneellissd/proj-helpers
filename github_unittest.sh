@@ -6,7 +6,7 @@ set -x
 which python
 python --version
 
-if [ x"${PROJ_PYTHON_EXE}" == "" ]
+if [ x"${PROJ_PYTHON_EXE}" == x"" ]
 then
     # On my MAC, the one I need is "python3"
     for name in python3 python

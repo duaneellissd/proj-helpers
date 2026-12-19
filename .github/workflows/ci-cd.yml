@@ -6,12 +6,14 @@ jobs:
   unit-test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: True
       matrix:
-        python-version: ['3.10','3.11','3.12','3.13']
+        python-version: ["3.10","3.11","3.12","3.13"]
     steps:
       - uses: actions/checkout@v7
-      - name: Setup Python
-        uses: actions/setup-python@v6
-          with: python-version: ${{ matrix.python-version }}
-      - name: Run CI-CD Unit Test
+      - name: Setup Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run CI-CD Unit Test with ${{ matrix.python-version }}
       - run: bash github_unittest.sh

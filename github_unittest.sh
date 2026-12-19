@@ -15,7 +15,7 @@ then
         if [ x"${answer}" != x"" ]
         then
             # found set it.
-            export PROJ_PYTHON_EXE="${x}"
+            export PROJ_PYTHON_EXE="${answer}"
             break
         fi
     done

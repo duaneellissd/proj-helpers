@@ -12,12 +12,10 @@ then
     for name in python3 python
     do
         answer=`which $name`
-        if [ x"${answer}" == x"" ]
+        if [ x"${answer}" != x"" ]
         then
             # found set it.
             export PROJ_PYTHON_EXE="${x}"
-            continue
-        else
             break
         fi
     done

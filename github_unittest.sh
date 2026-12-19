@@ -5,7 +5,7 @@
 # since we are on a Virtual Machine (github runner)
 # our PROJ_ROOT_DIR is not set, it is required by our scripts
 # so we set it.
-tmp=`realpath ${BASH_SOURCES[0]}`
+tmp=`realpath ${BASH_SOURCE[0]}`
 tmp=`dirname "${tmp}"`
 export PROJ_ROOT_DIR="${tmp}"
 

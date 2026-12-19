@@ -2,6 +2,10 @@
 # GITHUB dos not set our magic "PROJ_PYTHON_EXE" variable
 # so we set this for our self.
 
+set -x
+which python
+python --version
+
 if [ x"${PROJ_PYTHON_EXE}" == "" ]
 then
     # On my MAC, the one I need is "python3"
